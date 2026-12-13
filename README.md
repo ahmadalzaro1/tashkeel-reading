@@ -1,5 +1,7 @@
 # تَشْكِيل | Arabic reading practice
 
+[Watch Salma · 0:56](https://ahmadalzaro1.github.io/tashkeel-reading/videos/Salma.mp4) · [Watch Omar · 1:18](https://ahmadalzaro1.github.io/tashkeel-reading/videos/Omar.mp4)
+
 [جرّب التمرين في المتصفح](https://ahmadalzaro1.github.io/tashkeel-reading/) للاستماع إلى أمثلة اصطناعية. لتسجيل صوتك ومراجعة الكلمات على جهازك، اتبع خطوات التثبيت أدناه.
 
 بعد فتح الصفحة المحلية، اختر «أبدأ القراءة» ثم «انتهيت». اضغط على كلمة لسماع المقطع، وراجع التسجيل الكامل عند الشكّ. من «خيارات» اختر «تسجيلاتي» لمراجعة التفريغ أو «نصّي» لاستخدام فقرة مشكولة من اختيارك. قد يخطئ النموذج في الحركة أو في تحديد بداية الكلمة ونهايتها. القرار للمعلّم.
